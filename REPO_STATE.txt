@@ -1,0 +1,16 @@
+repo_root=/home/s2758621/CLARE/clare
+bundle_created_utc=2026-07-05T12:55:00Z
+git_head=342fc98d8a981ebb052b2558c4a918be2f9262f0
+
+git_status_short:
+ M bash/clare/run_smolvla_libero_SRC_UPPER_BOUND_expertmlp.sh
+ M bash/clare/smolvla_libero_10_baseline_EVALUATION_SCRIPT_fnum_step.sh
+ M lerobot_lsy/src/lerobot/configs/eval.py
+ M lerobot_lsy/src/lerobot/scripts/clare.py
+ M lerobot_lsy/src/lerobot/scripts/eval.py
+ M lerobot_lsy/src/lerobot/scripts/train.py
+?? bash/clare/libero_test_action_time_lora_vs_mlp.sh
+?? bash/clare/smolvla_obj3_3509017_rng_restore_check.sh
+?? bash/clare/smolvla_rng_replay_3509017_eval.sh
+?? bash/clare/summarize_smolvla_multiseed_eval.py
+?? lerobot_lsy/src/lerobot/utils/trainable_boundary.py
